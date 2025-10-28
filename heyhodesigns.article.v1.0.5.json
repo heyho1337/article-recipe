@@ -1,0 +1,13 @@
+{
+    "manifests": {
+        "heyhodesigns/article": {
+            "manifest": {
+                "copy-from-package": {
+                    "src/": "src/",
+                    "templates/@article/": "templates/bundles/heyhodesigns/article/"
+                }
+            },
+            "ref": "e4eabf5aed72e24fca72e12614554081548c5d3f"
+        }
+    }
+}

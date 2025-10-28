@@ -1,0 +1,7 @@
+{
+  "copy-from-package": {
+        "src/": "src/",
+        "assets/": "assets/",
+        "templates/@article/": "templates/bundles/heyhodesigns/article/"
+    }
+}
